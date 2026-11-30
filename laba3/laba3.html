@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <title>Лб №3</title>
+  <script src="script.js"> </script>
+  <style>
+  body {
+    font-size: 30px;
+  }
+  </style><!-- SEVEN type of selectors -->
+</head>
+<body>
+<!-- git remote show origin, commit -m "", add, rm, push -->
+  <div id="test" style="width: 40%;word-wrap: break-word; border-style: solid;float: left">
+    Waiting for input... </div>
+  <form id="bruh" style="float: right">
+    <label><b>Форма для додання студента</b></label><br>
+    <label for="lastname">Прізвище: </label><br>
+      <input type="text" id="lastname" name="lastname"><br>
+    <label for="mark">Оцінки (5) </label><br>
+      <input max="5" min="2" id="mark1" name="mark1" step="1" type="number" value="2">
+      <input max="5" min="2" id="mark2" name="mark2" step="1" type="number" value="2">
+      <input max="5" min="2" id="mark3" name="mark3" step="1" type="number" value="2"><br>
+      <input max="5" min="2" id="mark4" name="mark4" step="1" type="number" value="2">
+      <input max="5" min="2" id="mark5" name="mark5" step="1" type="number" value="2"><br>
+    <input type="button" value="Додати" onclick="add_info()"><br><br>
+    <input type="button" value="Вивести інформацію" onclick="show_info()">
+  </form>
+
+</body>
+</html>
